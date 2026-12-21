@@ -113,57 +113,33 @@
 
 ---
 
-<h2 align="center">🚀 My Featured Projects</h2>
 
-<table align="center">
-<tr>
-<td width="50%">
-<h3 align="center">🔍 Finders Hub</h3>
-<p align="center">
-Lost and Found Portal built using Python, Flask, SQLite, HTML, CSS and JavaScript.
-<br><br>
-<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
-<img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white">
+<h2 align="center">🚀 Featured Projects</h2>
+
+<div align="center">
+
+<a href="https://github.com/Prashant0517/Finders-Hub">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prashant0517&repo=Finders-Hub&theme=default&hide_border=true&bg_color=#FFF1E6&title_color=2563EB&text_color=334155" alt="Finders Hub"/>
 </a>
-</p>
-</td>
 
-<td width="50%">
-<h3 align="center">🔐 Smart Digital Evidence Locker</h3>
-<p align="center">
-A project focused on secure digital evidence storage and management.
-<br><br>
-<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
-<img src="https://img.shields.io/badge/View_Project-C4B5FD?style=for-the-badge&logo=github&logoColor=black">
+<a href="https://github.com/Prashant0517/Smart-Digital-Evidence-Locker-Console-Based-">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prashant0517&repo=Smart-Digital-Evidence-Locker-Console-Based-&theme=default&hide_border=true&bg_color=#FFF1E6&title_color=2563EB&text_color=334155" alt="Smart Digital Evidence Locker"/>
 </a>
-</p>
-</td>
-</tr>
 
-<tr>
-<td width="50%">
-<h3 align="center">🏦 Banking Operations Simulator</h3>
-<p align="center">
-A Python-based project simulating common banking operations.
-<br><br>
-<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
-<img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://github.com/Prashant0517/Banking-Operations-Simulator">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prashant0517&repo=Banking-Operations-Simulator&theme=default&hide_border=true&bg_color=#FFF1E6&title_color=2563EB&text_color=334155" alt="Banking Operations Simulator"/>
 </a>
-</p>
-</td>
 
-<td width="50%">
-<h3 align="center">💻 More Projects</h3>
-<p align="center">
-Explore my GitHub repositories for more development work.
-<br><br>
+</div>
+
+<div align="center">
+
 <a href="https://github.com/Prashant0517?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Repositories-C4B5FD?style=for-the-badge&logo=github&logoColor=black">
+<img src="https://img.shields.io/badge/Explore%20All%20Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
 </a>
-</p>
-</td>
-</tr>
-</table>
+
+</div>
+
 
 ---
 
@@ -204,12 +180,11 @@ Explore my GitHub repositories for more development work.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Prashant0517&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant0517&layout=compact&theme=tokyonight&hide_border=true"/>
-
+<img src="https://github-readme-stats.vercel.app/api?username=Prashant0517&show_icons=true&bg_color=FFF1E6&title_color=C47755&text_color=3D3028&icon_color=C47755&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant0517&layout=compact&bg_color=FFF1E6&title_color=C47755&text_color=3D3028&hide_border=true" />
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Prashant0517&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Prashant0517&background=FFF1E6&ring=C47755&fire=C47755&currStreakLabel=3D3028&sideLabels=3D3028&currStreakNum=3D3028&sideNums=3D3028&dates=8A7569&hide_border=true" />
 
 </div>
 

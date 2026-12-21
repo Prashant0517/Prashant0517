@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Prashant Patil
+<h2 align="center">👋 Hi, I'm Prashant Patil</h2>
 
 <div align="center">
 
@@ -15,8 +15,8 @@
 
 ---
 
-## 🚀 About Me
-
+<h2 align="center">🚀 About Me</h2>
+<div align="center">
 - 🐍 Passionate **Python Developer** with hands-on experience in backend and full-stack web development.
 - 🎓 Computer Engineering graduate with an **8.44 CGPA**.
 - 💼 Completed **6 months of training and internship** as a Junior Software Engineer at Cravita Technology.
@@ -26,11 +26,11 @@
 - 🧠 Strong foundation in **OOP, DSA, DBMS and software development**.
 - 🌱 Currently improving my skills in Django REST Framework and advanced backend development.
 - 🎯 Actively looking for **Python Developer, Backend Developer and Software Engineer** opportunities.
-
+</div>
 ---
 
-## 🛠️ Technical Skills
-
+<h2 align="center">🛠️ Technical Skills</h2>
+<div align="center">
 ### 👨‍💻 Programming Languages
 
 <p>
@@ -86,10 +86,11 @@
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 </p>
+</div>
 
 ---
 
-## 💼 Professional Experience
+<h2 align="center">💼 Professional Experience</h2>
 
 ### 🏢 Junior Software Engineer
 **Cravita Technology**
@@ -112,40 +113,61 @@
 
 ---
 
-## 📌 Featured Projects
+<h2 align="center">🚀 My Featured Projects</h2>
 
-### 🔍 FindersHub – Lost and Found Portal
+<table align="center">
+<tr>
+<td width="50%">
+<h3 align="center">🔍 Finders Hub</h3>
+<p align="center">
+Lost and Found Portal built using Python, Flask, SQLite, HTML, CSS and JavaScript.
+<br><br>
+<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
+<img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
+</td>
 
-`Python` `Flask` `HTML` `CSS` `JavaScript` `SQLite` `MySQL`
+<td width="50%">
+<h3 align="center">🔐 Smart Digital Evidence Locker</h3>
+<p align="center">
+A project focused on secure digital evidence storage and management.
+<br><br>
+<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
+<img src="https://img.shields.io/badge/View_Project-C4B5FD?style=for-the-badge&logo=github&logoColor=black">
+</a>
+</p>
+</td>
+</tr>
 
-- Full-stack web application for managing lost and found items.
-- User and admin authentication.
-- Role-based access control.
-- CRUD operations with search and filtering.
-- Responsive and interactive user interface.
+<tr>
+<td width="50%">
+<h3 align="center">🏦 Banking Operations Simulator</h3>
+<p align="center">
+A Python-based project simulating common banking operations.
+<br><br>
+<a href="https://github.com/Prashant0517/REPLACE_WITH_REPO">
+<img src="https://img.shields.io/badge/View_Project-58A6FF?style=for-the-badge&logo=github&logoColor=white">
+</a>
+</p>
+</td>
 
-### 📁 Smart Digital Evidence Locker
-
-`Python` `SQLite` `OOP`
-
-- Digital evidence record management application.
-- Admin and user authentication.
-- Role-based access management.
-- Audit logging for user activities.
-- Modular object-oriented architecture.
-
-### 🏦 Banking Operations Simulator
-
-`Python` `OOP`
-
-- Console-based banking management application.
-- Account creation and balance inquiry.
-- Deposit, withdrawal and fund transfer.
-- Modular customer, account and transaction classes.
+<td width="50%">
+<h3 align="center">💻 More Projects</h3>
+<p align="center">
+Explore my GitHub repositories for more development work.
+<br><br>
+<a href="https://github.com/Prashant0517?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_Repositories-C4B5FD?style=for-the-badge&logo=github&logoColor=black">
+</a>
+</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 Achievements
+<h2 align="center">🏆 Achievements</h2> 
 
 - 🥈 **2nd Rank in SE** – Computer Engineering.
 - 🥉 **3rd Rank in TE** – Computer Engineering.
@@ -154,7 +176,8 @@
 
 ---
 
-## 📜 Certifications
+<h2 align="center">📜 Certifications</h2> 
+
 
 - ☁️ Oracle Cloud Infrastructure 2025 Generative AI Professional.
 - 📊 Power BI Micro Course Certification.
@@ -162,8 +185,9 @@
 
 ---
 
-## 🧠 Core Competencies
+<h2 align="center">🧠 Core Competencies</h2> 
 
+<div align="center">
 <p>
 <img src="https://img.shields.io/badge/OOP-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DSA-7C3AED?style=for-the-badge"/>
@@ -172,10 +196,11 @@
 <img src="https://img.shields.io/badge/REST_API-EA580C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Unit_Testing-DC2626?style=for-the-badge"/>
 </p>
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center"> 📊 GitHub Statistics</h2>
 
 <div align="center">
 
@@ -190,7 +215,7 @@
 
 ---
 
-## 🏆 GitHub Trophies
+<h2 align="center">🏆 GitHub Trophies</h2> 
 
 <div align="center">
 
@@ -200,8 +225,8 @@
 
 ---
 
-## 🌐 Connect With Me
 
+<h2 align="center"> 🌐 Connect With Me</h2>
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prashant-patil-1a2a71259)
@@ -218,7 +243,7 @@
 
 ---
 
-## 🤝 Let's Collaborate!
+<h2 align="center"> 🤝 Let's Collaborate!</h2>
 
 - 💼 Open to full-time job opportunities.
 - 🚀 Interested in Python and backend development projects.

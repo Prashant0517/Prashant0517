@@ -17,15 +17,15 @@
 
 <h2 align="center">🚀 About Me</h2>
 <div align="center">
-- 🐍 Passionate **Python Developer** with hands-on experience in backend and full-stack web development.
-- 🎓 Computer Engineering graduate with an **8.44 CGPA**.
-- 💼 Completed **6 months of training and internship** as a Junior Software Engineer at Cravita Technology.
-- 🌐 Experienced in developing web applications using **Django, Flask, REST APIs and SQL**.
+- 🐍 Passionate Python Developer with hands-on experience in backend and full-stack web development.
+- 🎓 Computer Engineering graduate with an 8.44 CGPA.
+- 💼 Completed 6 months of training and internship as a Junior Software Engineer at Cravita Technology.
+- 🌐 Experienced in developing web applications using Django, Flask, REST APIs and SQL.
 - 🔐 Skilled in implementing authentication, authorization, role-based access control and CRUD operations.
-- 📊 Completed a **3-month Data Science virtual internship** at Cognify Technologies.
-- 🧠 Strong foundation in **OOP, DSA, DBMS and software development**.
+- 📊 Completed a 3-month Data Science virtual internship at Cognify Technologies.
+- 🧠 Strong foundation in OOP, DSA, DBMS and software development.
 - 🌱 Currently improving my skills in Django REST Framework and advanced backend development.
-- 🎯 Actively looking for **Python Developer, Backend Developer and Software Engineer** opportunities.
+- 🎯 Actively looking for Python Developer, Backend Developer and Software Engineer opportunities.
 </div>
 ---
 

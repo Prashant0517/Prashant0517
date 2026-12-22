@@ -27,6 +27,7 @@
 - 🌱 Currently improving my skills in Django REST Framework and advanced backend development.<br>
 - 🎯 Actively looking for Python Developer, Backend Developer and Software Engineer opportunities.<br>
 </div>
+
 ---
 
 <h2 align="center">🛠️ Technical Skills</h2>

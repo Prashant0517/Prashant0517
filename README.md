@@ -185,7 +185,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant0517&layout=compact&bg_color=FFF1E6&title_color=C47755&text_color=3D3028&hide_border=true" />
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Prashant0517&background=FFF1E6&ring=C47755&fire=C47755&currStreakLabel=3D3028&sideLabels=3D3028&currStreakNum=3D3028&sideNums=3D3028&dates=8A7569&hide_border=true" />
+<!-- <img src="https://streak-stats.demolab.com?user=Prashant0517&background=FFF1E6&ring=C47755&fire=C47755&currStreakLabel=3D3028&sideLabels=3D3028&currStreakNum=3D3028&sideNums=3D3028&dates=8A7569&hide_border=true" /> -->
 
 </div>
 
